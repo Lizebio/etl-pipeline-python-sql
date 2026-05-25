@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.DS_Store
+output/raw/
+# Keep the DB in git so the Actions workflow can commit updates
+# but ignore raw JSON dumps (can be large)
